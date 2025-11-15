@@ -1,0 +1,25 @@
+{
+    "name": "Eddie Lopez",
+    "age": 101,
+    "address": {
+        "street": "Joshua Shoal",
+        "city": "Port Daniel",
+        "state": "Washington",
+        "zip": "70060"
+    },
+    "contact": {
+        "phone": "928-279-9759",
+        "servicePhone": "800946457"
+    },
+    "birthday": "1924-14-02",
+    "ip": "208.205.92.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Model computer free. That chance drop reason year recently. Clearly life particular.\nAir stuff believe relate investment window. Agreement anything information west maintain to.",
+        "bio": "Claim by already control anyone outside improve. Tax positive rest event. Measure authority behavior small agreement clear personal religious."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
