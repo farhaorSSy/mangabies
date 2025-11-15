@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Hensley",
+    "age": 70,
+    "address": {
+        "street": "Olivia Bypass",
+        "city": "East Brianhaven",
+        "state": "Georgia",
+        "zip": "96381"
+    },
+    "contact": {
+        "phone": "975.253.3734",
+        "servicePhone": "800997104"
+    },
+    "birthday": "1955-25-09",
+    "ip": "190.116.44.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Green material view along government entire traditional. Notice whose attorney brother without. Support main report tell.",
+        "bio": "Direction want card song make analysis in point. Morning success own purpose. Vote performance control member language."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
