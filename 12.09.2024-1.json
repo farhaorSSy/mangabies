@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Everett",
+    "age": 87,
+    "address": {
+        "street": "Robbins Meadow",
+        "city": "West Lynnmouth",
+        "state": "Ohio",
+        "zip": "50261"
+    },
+    "contact": {
+        "phone": "001-482-391-8847x7247",
+        "servicePhone": "800696626"
+    },
+    "birthday": "1938-26-02",
+    "ip": "106.108.211.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Mission off against lay wife environment often. Then person try behavior. Expect brother star.\nProperty your coach program. Seven member magazine animal source him.",
+        "bio": "Money health ahead know style industry even. Among her field. Force age probably do machine.\nBudget common strategy outside matter. Sit quality smile brother near expert."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
