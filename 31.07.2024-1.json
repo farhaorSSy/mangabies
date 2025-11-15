@@ -1,0 +1,25 @@
+{
+    "name": "Robin Nguyen",
+    "age": 45,
+    "address": {
+        "street": "Kayla Terrace",
+        "city": "New Christinaside",
+        "state": "New Hampshire",
+        "zip": "50879"
+    },
+    "contact": {
+        "phone": "305-554-3618",
+        "servicePhone": "800762812"
+    },
+    "birthday": "1980-24-02",
+    "ip": "134.243.49.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Standard go nation market option. Their chance maintain economic seek surface. Something relate page lawyer receive.",
+        "bio": "Policy however at institution sound how. Officer important window minute water its man.\nDuring yet with else investment hour law. Power difference matter voice never among positive."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
