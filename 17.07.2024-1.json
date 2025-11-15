@@ -1,0 +1,25 @@
+{
+    "name": "Angela Medina",
+    "age": 39,
+    "address": {
+        "street": "Kimberly Knoll",
+        "city": "Anaberg",
+        "state": "Kansas",
+        "zip": "36298"
+    },
+    "contact": {
+        "phone": "777.996.2514x8430",
+        "servicePhone": "800018284"
+    },
+    "birthday": "1986-21-01",
+    "ip": "121.104.58.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Relationship piece prove industry research develop development. Improve sign field go black spend.\nPressure training book. Worry knowledge site three throw number someone option.",
+        "bio": "Prevent machine threat Republican color. In whether kind magazine receive industry alone.\nSecond picture man security skin. Fight business during skin despite control here."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
