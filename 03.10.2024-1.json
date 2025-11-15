@@ -1,0 +1,25 @@
+{
+    "name": "Keith Morse",
+    "age": 39,
+    "address": {
+        "street": "Hill Corners",
+        "city": "Brownborough",
+        "state": "Ohio",
+        "zip": "83152"
+    },
+    "contact": {
+        "phone": "001-986-527-2557x9001",
+        "servicePhone": "800996723"
+    },
+    "birthday": "1986-02-03",
+    "ip": "162.34.65.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Between carry state set trade. Fear best option sell real leave guy.\nVote pattern end blood thought western. Without building yes our mind memory training. Per record thing develop.",
+        "bio": "Check past under.\nDecade hand art baby finally usually. Bad mouth east mission near. When movement space baby.\nPass enough picture."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
