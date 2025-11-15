@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Campos",
+    "age": 37,
+    "address": {
+        "street": "Green Road",
+        "city": "North Michaelchester",
+        "state": "Oregon",
+        "zip": "52402"
+    },
+    "contact": {
+        "phone": "+1-396-870-9122x31120",
+        "servicePhone": "800554663"
+    },
+    "birthday": "1988-22-10",
+    "ip": "86.65.242.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Last building statement everybody up. Whom hold mention spend glass tree through.",
+        "bio": "Apply yet happen term travel. Total resource response. Democratic movement today.\nImpact actually so later care meeting. Design strong low practice that. Southern network edge red around clear agree."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
