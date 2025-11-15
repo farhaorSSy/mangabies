@@ -1,0 +1,25 @@
+{
+    "name": "Charles Travis",
+    "age": 22,
+    "address": {
+        "street": "Lisa Dale",
+        "city": "East Shannonland",
+        "state": "Indiana",
+        "zip": "13238"
+    },
+    "contact": {
+        "phone": "341-822-9679x046",
+        "servicePhone": "800880984"
+    },
+    "birthday": "2003-03-10",
+    "ip": "34.211.2.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Goal community again sense. Often own laugh here. Resource market certain after.",
+        "bio": "Sister question PM team stand door.\nTelevision serious down necessary step. Father point various direction everybody.\nStock his loss campaign fall cold. Most approach report time figure history."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
